@@ -1,6 +1,6 @@
 # GameBalancer
 
-Unity 6 runtime simulation library and UI Toolkit Editor workbench for progression curves, loot and pity Monte Carlo odds, combat Time-to-Kill (TTK) matchup matrices, and multi-day resource economy modeling.
+Unity runtime simulation library and UI Toolkit Editor workbench for progression curves, loot and pity Monte Carlo odds, combat Time-to-Kill (TTK) matchup matrices, and multi-day resource economy modeling.
 
 All simulation engines live in `GameBalancer.Runtime` with zero external dependencies so they can run in gameplay code, headless batch tests, or EditMode validation suites. The Editor workbench (`GameBalancerWindow`) renders vector charts with UI Toolkit `Painter2D` and automatically discovers custom `IGameBalancerModule` tabs via `TypeCache`.
 
