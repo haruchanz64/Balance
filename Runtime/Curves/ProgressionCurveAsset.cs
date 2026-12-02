@@ -231,7 +231,7 @@ namespace Haru.Balance.Curves
     /// <summary>
     /// Reusable ScriptableObject defining a game progression, stat, XP, or cost curve.
     /// </summary>
-    [CreateAssetMenu(fileName = "ProgressionCurve", menuName = "Haru/Balance/Progression Curve", order = 100)]
+    [CreateAssetMenu(fileName = "ProgressionCurve", menuName = "Balance/Progression Curve", order = 100)]
     public class ProgressionCurveAsset : ScriptableObject, IProgressionCurve
     {
         public string curveName = "XP Required";

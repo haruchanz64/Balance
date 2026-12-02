@@ -7,7 +7,7 @@ namespace Haru.Balance.Combat
     /// <summary>
     /// ScriptableObject describing a combatant archetype with optional progression curve scaling.
     /// </summary>
-    [CreateAssetMenu(fileName = "CombatantProfile", menuName = "Haru/Balance/Combatant Profile", order = 102)]
+    [CreateAssetMenu(fileName = "CombatantProfile", menuName = "Balance/Combatant Profile", order = 102)]
     public class CombatantProfileAsset : ScriptableObject, ICombatStatSource
     {
         public string combatantName = "Vanguard";

@@ -27,7 +27,7 @@ namespace Haru.Balance.Editor
         /// <summary>
         /// Opens or focuses the Haru.Balance Workbench window from the Unity menu bar.
         /// </summary>
-        [MenuItem("Tools/Haru/Gameplay/Balance/Balance Workbench", false, 136)]
+        [MenuItem("Tools/Balance/Balance Workbench", false, 136)]
         public static void ShowWindow()
         {
             var window = GetWindow<GameBalancerWindow>("GameBalancer");

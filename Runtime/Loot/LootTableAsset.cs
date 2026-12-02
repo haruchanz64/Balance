@@ -36,7 +36,7 @@ namespace Haru.Balance.Loot
     /// <summary>
     /// Reusable ScriptableObject defining a weighted loot table with optional soft/hard pity rules.
     /// </summary>
-    [CreateAssetMenu(fileName = "LootTable", menuName = "Haru/Balance/Loot Table", order = 101)]
+    [CreateAssetMenu(fileName = "LootTable", menuName = "Balance/Loot Table", order = 101)]
     public class LootTableAsset : ScriptableObject
     {
         public string tableName = "Standard Chest";

@@ -62,7 +62,7 @@ namespace Haru.Balance.Economy
     /// Reusable ScriptableObject defining currencies, faucets (income), and sinks (expenses)
     /// for multi-day or multi-session economy simulation.
     /// </summary>
-    [CreateAssetMenu(fileName = "EconomyModel", menuName = "Haru/Balance/Economy Model", order = 103)]
+    [CreateAssetMenu(fileName = "EconomyModel", menuName = "Balance/Economy Model", order = 103)]
     public class EconomyModelAsset : ScriptableObject
     {
         public string modelName = "Core Progression Economy";
