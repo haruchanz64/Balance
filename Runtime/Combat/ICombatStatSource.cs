@@ -1,6 +1,6 @@
 using System;
 
-namespace GameBalancer.Combat
+namespace Haru.Balance.Combat
 {
     /// <summary>
     /// Evaluated per-level combat statistics consumed by <see cref="CombatSimulator"/> and <see cref="IDamageFormula"/>.

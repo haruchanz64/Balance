@@ -1,11 +1,11 @@
 {
-  "name": "GameBalancer.Editor.Tests",
-  "rootNamespace": "GameBalancer.Tests",
+  "name": "Haru.Balance.Editor.Tests",
+  "rootNamespace": "Haru.Balance.Tests",
   "references": [
     "UnityEngine.TestRunner",
     "UnityEditor.TestRunner",
-    "GameBalancer.Runtime",
-    "GameBalancer.Editor"
+    "Haru.Balance.Runtime",
+    "Haru.Balance.Editor"
   ],
   "includePlatforms": [
     "Editor"

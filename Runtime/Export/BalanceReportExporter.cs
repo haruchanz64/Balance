@@ -1,16 +1,16 @@
 using System;
 using System.Globalization;
 using System.Text;
-using GameBalancer.Combat;
-using GameBalancer.Curves;
-using GameBalancer.Economy;
-using GameBalancer.Loot;
+using Haru.Balance.Combat;
+using Haru.Balance.Curves;
+using Haru.Balance.Economy;
+using Haru.Balance.Loot;
 using UnityEngine;
 
-namespace GameBalancer.Export
+namespace Haru.Balance.Export
 {
     /// <summary>
-    /// Exports GameBalancer reports to CSV, JSON, and Markdown tables.
+    /// Exports Haru.Balance reports to CSV, JSON, and Markdown tables.
     /// CSV output is directly compatible with SpreadsheetToScriptableObjects.
     /// </summary>
     public static class BalanceReportExporter
@@ -174,7 +174,7 @@ namespace GameBalancer.Export
         }
 
         /// <summary>
-        /// Serializes any Unity-serializable GameBalancer report object to JSON via <see cref="JsonUtility"/>.
+        /// Serializes any Unity-serializable Haru.Balance report object to JSON via <see cref="JsonUtility"/>.
         /// </summary>
         /// <typeparam name="T">Serializable report type.</typeparam>
         /// <param name="report">Report instance to serialize.</param>

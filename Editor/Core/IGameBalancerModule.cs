@@ -1,7 +1,7 @@
 using System;
 using UnityEngine.UIElements;
 
-namespace GameBalancer.Editor.Core
+namespace Haru.Balance.Editor.Core
 {
     /// <summary>
     /// Host callbacks passed to each IGameBalancerModule when its UI Toolkit view is created.
@@ -32,7 +32,7 @@ namespace GameBalancer.Editor.Core
 
     /// <summary>
     /// Implement this interface in any Editor assembly to add a custom balancing simulator or tool
-    /// directly into the GameBalancer UI Toolkit Workbench. Modules are auto-discovered via TypeCache.
+    /// directly into the Haru.Balance UI Toolkit Workbench. Modules are auto-discovered via TypeCache.
     /// </summary>
     public interface IGameBalancerModule
     {

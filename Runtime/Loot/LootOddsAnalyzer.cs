@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace GameBalancer.Loot
+namespace Haru.Balance.Loot
 {
     /// <summary>
     /// Theoretical versus simulated drop statistics for a single entry in a <see cref="LootAnalysisReport"/>.

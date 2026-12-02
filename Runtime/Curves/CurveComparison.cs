@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace GameBalancer.Curves
+namespace Haru.Balance.Curves
 {
     /// <summary>
     /// Evaluated sample values and summary statistics for a single progression curve across a level range.

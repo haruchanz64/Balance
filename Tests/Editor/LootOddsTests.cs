@@ -1,8 +1,8 @@
 using System.Collections.Generic;
-using GameBalancer.Loot;
+using Haru.Balance.Loot;
 using NUnit.Framework;
 
-namespace GameBalancer.Tests
+namespace Haru.Balance.Tests
 {
     public sealed class LootOddsTests
     {

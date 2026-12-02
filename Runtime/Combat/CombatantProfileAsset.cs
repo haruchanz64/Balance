@@ -1,13 +1,13 @@
 using System;
-using GameBalancer.Curves;
+using Haru.Balance.Curves;
 using UnityEngine;
 
-namespace GameBalancer.Combat
+namespace Haru.Balance.Combat
 {
     /// <summary>
     /// ScriptableObject describing a combatant archetype with optional progression curve scaling.
     /// </summary>
-    [CreateAssetMenu(fileName = "CombatantProfile", menuName = "GameBalancer/Combatant Profile", order = 102)]
+    [CreateAssetMenu(fileName = "CombatantProfile", menuName = "Haru/Balance/Combatant Profile", order = 102)]
     public class CombatantProfileAsset : ScriptableObject, ICombatStatSource
     {
         public string combatantName = "Vanguard";

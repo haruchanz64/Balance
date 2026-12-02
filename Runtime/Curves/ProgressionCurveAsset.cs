@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
-using GameBalancer.Math;
+using Haru.Balance.Math;
 using UnityEngine;
 
-namespace GameBalancer.Curves
+namespace Haru.Balance.Curves
 {
     /// <summary>
     /// Mathematical model used by <see cref="ProgressionCurveSettings"/> to evaluate values across levels.
@@ -44,7 +44,7 @@ namespace GameBalancer.Curves
     }
 
     /// <summary>
-    /// Implement to plug a custom curve formula or external lookup table into GameBalancer.
+    /// Implement to plug a custom curve formula or external lookup table into Haru.Balance.
     /// </summary>
     public interface IProgressionCurve
     {
@@ -231,7 +231,7 @@ namespace GameBalancer.Curves
     /// <summary>
     /// Reusable ScriptableObject defining a game progression, stat, XP, or cost curve.
     /// </summary>
-    [CreateAssetMenu(fileName = "ProgressionCurve", menuName = "GameBalancer/Progression Curve", order = 100)]
+    [CreateAssetMenu(fileName = "ProgressionCurve", menuName = "Haru/Balance/Progression Curve", order = 100)]
     public class ProgressionCurveAsset : ScriptableObject, IProgressionCurve
     {
         public string curveName = "XP Required";

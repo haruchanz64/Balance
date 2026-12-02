@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace GameBalancer.Economy
+namespace Haru.Balance.Economy
 {
     /// <summary>
     /// Direction of currency movement for an <see cref="EconomyFlowNode"/>.
@@ -62,7 +62,7 @@ namespace GameBalancer.Economy
     /// Reusable ScriptableObject defining currencies, faucets (income), and sinks (expenses)
     /// for multi-day or multi-session economy simulation.
     /// </summary>
-    [CreateAssetMenu(fileName = "EconomyModel", menuName = "GameBalancer/Economy Model", order = 103)]
+    [CreateAssetMenu(fileName = "EconomyModel", menuName = "Haru/Balance/Economy Model", order = 103)]
     public class EconomyModelAsset : ScriptableObject
     {
         public string modelName = "Core Progression Economy";

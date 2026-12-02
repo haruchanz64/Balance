@@ -1,12 +1,8 @@
 {
-  "name": "GameBalancer.Editor",
-  "rootNamespace": "GameBalancer.Editor",
-  "references": [
-    "GameBalancer.Runtime"
-  ],
-  "includePlatforms": [
-    "Editor"
-  ],
+  "name": "Haru.Balance.Runtime",
+  "rootNamespace": "Haru.Balance",
+  "references": [],
+  "includePlatforms": [],
   "excludePlatforms": [],
   "allowUnsafeCode": false,
   "overrideReferences": false,

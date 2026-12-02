@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace GameBalancer.Loot
+namespace Haru.Balance.Loot
 {
     /// <summary>
     /// Single weighted drop entry inside a <see cref="LootTableAsset"/>.
@@ -36,7 +36,7 @@ namespace GameBalancer.Loot
     /// <summary>
     /// Reusable ScriptableObject defining a weighted loot table with optional soft/hard pity rules.
     /// </summary>
-    [CreateAssetMenu(fileName = "LootTable", menuName = "GameBalancer/Loot Table", order = 101)]
+    [CreateAssetMenu(fileName = "LootTable", menuName = "Haru/Balance/Loot Table", order = 101)]
     public class LootTableAsset : ScriptableObject
     {
         public string tableName = "Standard Chest";

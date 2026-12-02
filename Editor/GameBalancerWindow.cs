@@ -1,11 +1,11 @@
 using System;
 using System.Collections.Generic;
-using GameBalancer.Editor.Core;
+using Haru.Balance.Editor.Core;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace GameBalancer.Editor
+namespace Haru.Balance.Editor
 {
     /// <summary>
     /// Modern Unity 6 UI Toolkit Workbench hosting built-in and developer-defined IGameBalancerModule tabs.
@@ -25,9 +25,9 @@ namespace GameBalancer.Editor
         private IGameBalancerModule _activeModule;
 
         /// <summary>
-        /// Opens or focuses the GameBalancer Workbench window from the Unity menu bar.
+        /// Opens or focuses the Haru.Balance Workbench window from the Unity menu bar.
         /// </summary>
-        [MenuItem("Tools/HaruChanZ64/Gameplay/GameBalancer/Balance Workbench", false, 136)]
+        [MenuItem("Tools/Haru/Gameplay/Balance/Balance Workbench", false, 136)]
         public static void ShowWindow()
         {
             var window = GetWindow<GameBalancerWindow>("GameBalancer");
@@ -36,7 +36,7 @@ namespace GameBalancer.Editor
         }
 
         /// <summary>
-        /// Opens or focuses the GameBalancer Workbench and routes <paramref name="asset"/> to the first module
+        /// Opens or focuses the Haru.Balance Workbench and routes <paramref name="asset"/> to the first module
         /// whose <see cref="IGameBalancerModule.TryAcceptAsset"/> returns <c>true</c>.
         /// </summary>
         /// <param name="asset">ScriptableObject asset to load into its matching balancing module.</param>
@@ -144,7 +144,7 @@ namespace GameBalancer.Editor
                 }
                 catch (Exception ex)
                 {
-                    Debug.LogWarning($"[GameBalancer] Failed to instantiate module '{t.FullName}': {ex.Message}");
+                    Debug.LogWarning($"[Haru.Balance] Failed to instantiate module '{t.FullName}': {ex.Message}");
                 }
             }
 
@@ -249,7 +249,7 @@ namespace GameBalancer.Editor
         /// </summary>
         private static void AttachStyleSheet(VisualElement target)
         {
-            const string packagePath = "Packages/com.haruchanz64.game-balancer/Editor/UI/GameBalancerStyles.uss";
+            const string packagePath = "Packages/com.haruchanz64.balance/Editor/UI/GameBalancerStyles.uss";
             var sheet = AssetDatabase.LoadAssetAtPath<StyleSheet>(packagePath);
             if (sheet == null)
             {

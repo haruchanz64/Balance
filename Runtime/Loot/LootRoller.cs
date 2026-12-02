@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace GameBalancer.Loot
+namespace Haru.Balance.Loot
 {
     /// <summary>
     /// Outcome of a single loot roll, including the selected entry, rolled stack quantity, and pity flag.

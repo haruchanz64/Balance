@@ -1,16 +1,16 @@
-using GameBalancer.Combat;
-using GameBalancer.Curves;
-using GameBalancer.Economy;
-using GameBalancer.Loot;
+using Haru.Balance.Combat;
+using Haru.Balance.Curves;
+using Haru.Balance.Economy;
+using Haru.Balance.Loot;
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace GameBalancer.Editor.Inspectors
+namespace Haru.Balance.Editor.Inspectors
 {
     /// <summary>
-    /// Shared UI Toolkit inspector builder that appends a live summary card and an Open in GameBalancer button.
+    /// Shared UI Toolkit inspector builder that appends a live summary card and an Open in Haru.Balance button.
     /// </summary>
     internal static class GameBalancerInspectorHelper
     {
@@ -82,7 +82,7 @@ namespace GameBalancer.Editor.Inspectors
             var asset = (ProgressionCurveAsset)target;
             string summary =
                 $"Preview: Lv1 = {asset.Evaluate(1):F1}  |  Lv10 = {asset.Evaluate(10):F1}  |  Lv50 = {asset.Evaluate(50):F1}";
-            return GameBalancerInspectorHelper.BuildInspector(this, summary, "Open in GameBalancer (Curves)");
+            return GameBalancerInspectorHelper.BuildInspector(this, summary, "Open in Haru.Balance (Curves)");
         }
     }
 
@@ -98,7 +98,7 @@ namespace GameBalancer.Editor.Inspectors
             var asset = (LootTableAsset)target;
             string summary =
                 $"Entries: {asset.entries?.Count ?? 0}  |  Total Weight: {asset.GetTotalWeight():F1}  |  Pity: {(asset.pityRule != null && asset.pityRule.enabled ? $"Soft {asset.pityRule.softPityStartPull} / Hard {asset.pityRule.hardPityPull}" : "Off")}";
-            return GameBalancerInspectorHelper.BuildInspector(this, summary, "Open in GameBalancer (Loot & Pity)");
+            return GameBalancerInspectorHelper.BuildInspector(this, summary, "Open in Haru.Balance (Loot & Pity)");
         }
     }
 
@@ -117,7 +117,7 @@ namespace GameBalancer.Editor.Inspectors
             string summary =
                 $"Lv1: {lv1.maxHp:F0} HP / {lv1.attack:F1} ATK / {lv1.defense:F1} DEF\n" +
                 $"Lv20: {lv20.maxHp:F0} HP / {lv20.attack:F1} ATK / {lv20.defense:F1} DEF";
-            return GameBalancerInspectorHelper.BuildInspector(this, summary, "Open in GameBalancer (Combat Matrix)");
+            return GameBalancerInspectorHelper.BuildInspector(this, summary, "Open in Haru.Balance (Combat Matrix)");
         }
     }
 
@@ -132,7 +132,7 @@ namespace GameBalancer.Editor.Inspectors
         {
             var asset = (EconomyModelAsset)target;
             string summary = $"Currencies: {asset.currencies?.Count ?? 0}  |  Flow Nodes: {asset.flows?.Count ?? 0}";
-            return GameBalancerInspectorHelper.BuildInspector(this, summary, "Open in GameBalancer (Economy)");
+            return GameBalancerInspectorHelper.BuildInspector(this, summary, "Open in Haru.Balance (Economy)");
         }
     }
 }

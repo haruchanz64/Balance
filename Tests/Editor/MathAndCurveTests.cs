@@ -1,10 +1,10 @@
 using System.Collections.Generic;
-using GameBalancer.Curves;
-using GameBalancer.Math;
+using Haru.Balance.Curves;
+using Haru.Balance.Math;
 using NUnit.Framework;
 using UnityEngine;
 
-namespace GameBalancer.Tests
+namespace Haru.Balance.Tests
 {
     public sealed class MathAndCurveTests
     {
