@@ -1,18 +1,18 @@
 using System.Collections.Generic;
 using System.IO;
-using Haru.Balance.Economy;
-using Haru.Balance.Editor.Core;
-using Haru.Balance.Editor.UI;
-using Haru.Balance.Export;
+using Balance.Economy;
+using Balance.Editor.Core;
+using Balance.Editor.UI;
+using Balance.Export;
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Haru.Balance.Editor.Modules
+namespace Balance.Editor.Modules
 {
     /// <summary>
-    /// Built-in Haru.Balance Workbench module for simulating multi-day currency faucets and sinks,
+    /// Built-in Balance Workbench module for simulating multi-day currency faucets and sinks,
     /// plotting balance and flow timelines, and surfacing inflation or starvation alerts.
     /// </summary>
     public sealed class EconomyModule : IGameBalancerModule

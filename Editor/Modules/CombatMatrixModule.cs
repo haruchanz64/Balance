@@ -1,17 +1,17 @@
 using System.Collections.Generic;
 using System.IO;
-using Haru.Balance.Combat;
-using Haru.Balance.Editor.Core;
-using Haru.Balance.Export;
+using Balance.Combat;
+using Balance.Editor.Core;
+using Balance.Export;
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Haru.Balance.Editor.Modules
+namespace Balance.Editor.Modules
 {
     /// <summary>
-    /// Built-in Haru.Balance Workbench module for running round-robin combat simulations across
+    /// Built-in Balance Workbench module for running round-robin combat simulations across
     /// <see cref="CombatantProfileAsset"/> rosters and rendering Win-Rate/TTK heatmaps and outlier alerts.
     /// </summary>
     public sealed class CombatMatrixModule : IGameBalancerModule

@@ -1,8 +1,8 @@
-# Haru.Balance
+# Balance
 
 Unity runtime simulation library and UI Toolkit Editor workbench for progression curves, loot and pity Monte Carlo odds, combat Time-to-Kill (TTK) matchup matrices, and multi-day resource economy modeling.
 
-All simulation engines live in `Haru.Balance.Runtime` with zero external dependencies so they can run in gameplay code, headless batch tests, or EditMode validation suites. The Editor workbench (`GameBalancerWindow`) renders vector charts with UI Toolkit `Painter2D` and automatically discovers custom `IGameBalancerModule` tabs via `TypeCache`.
+All simulation engines live in `Balance.Runtime` with zero external dependencies so they can run in gameplay code, headless batch tests, or EditMode validation suites. The Editor workbench (`GameBalancerWindow`) renders vector charts with UI Toolkit `Painter2D` and automatically discovers custom `IGameBalancerModule` tabs via `TypeCache`.
 
 ## Features
 
@@ -11,12 +11,12 @@ All simulation engines live in `Haru.Balance.Runtime` with zero external depende
 - **Loot and pity odds (`LootTableAsset`, `LootRoller`, `LootOddsAnalyzer`):** Provides seedable weighted rolls, soft and hard pity rules tracked via `PityState`, draw-without-replacement batches (`RollWithoutReplacement`), and Pseudo-Random Distribution procs (`RollPseudoRandomProc`, `ComputePrdConstant`). Compares theoretical drop rates and expected value against Monte Carlo trials with P50, P90, P95, P99, and worst-case pulls to a target rarity.
 - **Combat matchup matrix (`CombatantProfileAsset`, `CombatSimulator`, `MatchupMatrixRunner`):** Runs seedable discrete-event 1v1 duels with attack speed scheduling, HP regeneration, dodge, damage variance, critical hits, and three built-in mitigation modes (`ArmorPercentage`, `FlatReduction`, `CustomExpression`) plus custom `IDamageFormula` hooks. Produces N x N Win-Rate and TTK heatmaps and flags `Overpowered`, `Underpowered`, `TtkTooFast`, and `TtkTooSlow` outliers.
 - **Economy flow modeling (`EconomyModelAsset`, `EconomySimulator`):** Models multi-currency faucets and sinks over daily or per-session horizons using flat values or expressions (`day`, `session`, `level`, `balance`), supporting `EveryDay`, `EveryNDays`, and `OneTimeOnDay` cadences, currency caps, inflation alerts, and mandatory-sink starvation detection.
-- **Extensible UI Toolkit workbench and reporting (`GameBalancerWindow`, `BalanceReportExporter`):** Ships with four built-in tabs (`Curves & Formulas`, `Loot & Pity Odds`, `Combat Matrix`, `Economy Flow`), custom UI Toolkit inspectors with live previews and one-click **Open in Haru.Balance** routing, GPU-accelerated `BalanceLineChartElement` charts, and CSV/JSON/Markdown exports.
+- **Extensible UI Toolkit workbench and reporting (`GameBalancerWindow`, `BalanceReportExporter`):** Ships with four built-in tabs (`Curves & Formulas`, `Loot & Pity Odds`, `Combat Matrix`, `Economy Flow`), custom UI Toolkit inspectors with live previews and one-click **Open in Balance** routing, GPU-accelerated `BalanceLineChartElement` charts, and CSV/JSON/Markdown exports.
 
 ## Requirements
 
 - Unity `6000.0` or newer
-- Zero required external dependencies (`Haru.Balance.Runtime` and `Haru.Balance.Editor` have no third-party package references)
+- Zero required external dependencies (`Balance.Runtime` and `Balance.Editor` have no third-party package references)
 
 ## Installation
 
@@ -27,7 +27,7 @@ All simulation engines live in `Haru.Balance.Runtime` with zero external depende
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/Haru.Balance.git
+https://github.com/haruchanz64/Balance.git
 ```
 
 ### Local package
@@ -37,7 +37,7 @@ Add the package path to `Packages/manifest.json`:
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.balance": "file:../Plugins/Haru.Balance"
+    "com.haruchanz64.balance": "file:../Plugins/Balance"
   }
 }
 ```
@@ -46,12 +46,12 @@ Add the package path to `Packages/manifest.json`:
 
 1. Open **Tools > Balance > Balance Workbench**.
 2. Click any of the four built-in modules in the sidebar (**Curves & Formulas**, **Loot & Pity Odds**, **Combat Matrix**, or **Economy Flow**). Each module runs with built-in demo data when no assets are assigned.
-3. To persist project data, create assets from **Assets > Create > Haru.Balance**:
+3. To persist project data, create assets from **Assets > Create > Balance**:
    - `Progression Curve` (`ProgressionCurveAsset`)
    - `Loot Table` (`LootTableAsset`)
    - `Combatant Profile` (`CombatantProfileAsset`)
    - `Economy Model` (`EconomyModelAsset`)
-4. Select any created asset in the Project window to inspect its live summary card in the Inspector, then click **Open in Haru.Balance** to route the asset directly into its matching Workbench tab.
+4. Select any created asset in the Project window to inspect its live summary card in the Inspector, then click **Open in Balance** to route the asset directly into its matching Workbench tab.
 5. Export CSV, JSON, or Markdown reports from the action bar in each module. Curve and economy CSV exports use plain header rows and invariant numeric formatting, making them compatible with [SpreadsheetToScriptableObjects](https://github.com/haruchanz64/SpreadsheetToScriptableObjects) for round-trip asset updates.
 
 ## Core concepts
@@ -94,8 +94,8 @@ At the end of the horizon, `inflationFlagged` is set when `inflationAlertThresho
 ### 1. Bake a progression curve and compare curve ratios
 
 ```csharp
-using Haru.Balance.Curves;
-using Haru.Balance.Export;
+using Balance.Curves;
+using Balance.Export;
 using UnityEngine;
 
 public sealed class ProgressionLookupExample : MonoBehaviour
@@ -127,7 +127,7 @@ public sealed class ProgressionLookupExample : MonoBehaviour
 ### 2. Roll loot with pity, draw without replacement, and analyze Monte Carlo odds
 
 ```csharp
-using Haru.Balance.Loot;
+using Balance.Loot;
 using UnityEngine;
 
 public sealed class LootRuntimeExample : MonoBehaviour
@@ -164,7 +164,7 @@ public sealed class LootRuntimeExample : MonoBehaviour
 Implement `ICombatStatSource` on your own character or enemy ScriptableObjects and `IDamageFormula` for game-specific mitigation math:
 
 ```csharp
-using Haru.Balance.Combat;
+using Balance.Combat;
 using UnityEngine;
 
 public sealed class UnitConfigAsset : ScriptableObject, ICombatStatSource
@@ -227,7 +227,7 @@ Implement `IGameBalancerModule` in any Editor assembly with a public parameterle
 
 ```csharp
 #if UNITY_EDITOR
-using Haru.Balance.Editor.Core;
+using Balance.Editor.Core;
 using UnityEngine.UIElements;
 
 public sealed class StaminaBudgetModule : IGameBalancerModule
@@ -263,16 +263,16 @@ public sealed class StaminaBudgetModule : IGameBalancerModule
 
 | Type | Namespace | Purpose | Built-in implementation |
 | :--- | :--- | :--- | :--- |
-| `IProgressionCurve` | `Haru.Balance.Curves` | Evaluates a named curve by 1-based level for `CurveComparison` | `ProgressionCurveAsset` |
-| `ICombatStatSource` | `Haru.Balance.Combat` | Supplies level-evaluated `CombatStatSnapshot` data to combat sims | `CombatantProfileAsset` |
-| `IDamageFormula` | `Haru.Balance.Combat` | Overrides raw mitigated hit damage inside `CombatSimulator` | `DamageFormulaMode` (`ArmorPercentage`, `FlatReduction`, `CustomExpression`) |
-| `IGameBalancerModule` | `Haru.Balance.Editor.Core` | Auto-discovered UI Toolkit tab hosted inside `GameBalancerWindow` | `CurvesModule`, `LootModule`, `CombatMatrixModule`, `EconomyModule` |
-| `MathExpressionEvaluator` | `Haru.Balance.Math` | Parses and evaluates arithmetic expressions, variables, and math functions | `MathExpressionEvaluator` |
-| `LootRoller` / `LootOddsAnalyzer` | `Haru.Balance.Loot` | Seedable loot rolling (pity, without replacement, PRD) and Monte Carlo analysis | `LootRoller`, `LootOddsAnalyzer`, `LootTableAsset` |
-| `CombatSimulator` / `MatchupMatrixRunner` | `Haru.Balance.Combat` | Discrete-event 1v1 duel engine and N x N round-robin outlier analyzer | `CombatSimulator`, `MatchupMatrixRunner` |
-| `EconomySimulator` | `Haru.Balance.Economy` | Multi-day faucet/sink simulator with inflation and starvation alerts | `EconomySimulator`, `EconomyModelAsset` |
-| `BalanceReportExporter` | `Haru.Balance.Export` | Exports curve, loot, combat, and economy reports to CSV, JSON, and Markdown | `BalanceReportExporter` |
-| `BalanceLineChartElement` | `Haru.Balance.Editor.UI` | Reusable UI Toolkit `Painter2D` multi-series line chart with threshold overlay | `BalanceLineChartElement` |
+| `IProgressionCurve` | `Balance.Curves` | Evaluates a named curve by 1-based level for `CurveComparison` | `ProgressionCurveAsset` |
+| `ICombatStatSource` | `Balance.Combat` | Supplies level-evaluated `CombatStatSnapshot` data to combat sims | `CombatantProfileAsset` |
+| `IDamageFormula` | `Balance.Combat` | Overrides raw mitigated hit damage inside `CombatSimulator` | `DamageFormulaMode` (`ArmorPercentage`, `FlatReduction`, `CustomExpression`) |
+| `IGameBalancerModule` | `Balance.Editor.Core` | Auto-discovered UI Toolkit tab hosted inside `GameBalancerWindow` | `CurvesModule`, `LootModule`, `CombatMatrixModule`, `EconomyModule` |
+| `MathExpressionEvaluator` | `Balance.Math` | Parses and evaluates arithmetic expressions, variables, and math functions | `MathExpressionEvaluator` |
+| `LootRoller` / `LootOddsAnalyzer` | `Balance.Loot` | Seedable loot rolling (pity, without replacement, PRD) and Monte Carlo analysis | `LootRoller`, `LootOddsAnalyzer`, `LootTableAsset` |
+| `CombatSimulator` / `MatchupMatrixRunner` | `Balance.Combat` | Discrete-event 1v1 duel engine and N x N round-robin outlier analyzer | `CombatSimulator`, `MatchupMatrixRunner` |
+| `EconomySimulator` | `Balance.Economy` | Multi-day faucet/sink simulator with inflation and starvation alerts | `EconomySimulator`, `EconomyModelAsset` |
+| `BalanceReportExporter` | `Balance.Export` | Exports curve, loot, combat, and economy reports to CSV, JSON, and Markdown | `BalanceReportExporter` |
+| `BalanceLineChartElement` | `Balance.Editor.UI` | Reusable UI Toolkit `Painter2D` multi-series line chart with threshold overlay | `BalanceLineChartElement` |
 
 ## Included samples
 

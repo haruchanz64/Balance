@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Haru.Balance.Loot
+namespace Balance.Loot
 {
     /// <summary>
     /// Single weighted drop entry inside a <see cref="LootTableAsset"/>.

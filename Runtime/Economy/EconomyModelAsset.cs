@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Haru.Balance.Economy
+namespace Balance.Economy
 {
     /// <summary>
     /// Direction of currency movement for an <see cref="EconomyFlowNode"/>.

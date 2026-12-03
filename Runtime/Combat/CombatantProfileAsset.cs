@@ -1,8 +1,8 @@
 using System;
-using Haru.Balance.Curves;
+using Balance.Curves;
 using UnityEngine;
 
-namespace Haru.Balance.Combat
+namespace Balance.Combat
 {
     /// <summary>
     /// ScriptableObject describing a combatant archetype with optional progression curve scaling.

@@ -1,11 +1,11 @@
 using System;
 using System.Collections.Generic;
-using Haru.Balance.Editor.Core;
+using Balance.Editor.Core;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Haru.Balance.Editor
+namespace Balance.Editor
 {
     /// <summary>
     /// Modern Unity 6 UI Toolkit Workbench hosting built-in and developer-defined IGameBalancerModule tabs.
@@ -25,7 +25,7 @@ namespace Haru.Balance.Editor
         private IGameBalancerModule _activeModule;
 
         /// <summary>
-        /// Opens or focuses the Haru.Balance Workbench window from the Unity menu bar.
+        /// Opens or focuses the Balance Workbench window from the Unity menu bar.
         /// </summary>
         [MenuItem("Tools/Balance/Balance Workbench", false, 136)]
         public static void ShowWindow()
@@ -36,7 +36,7 @@ namespace Haru.Balance.Editor
         }
 
         /// <summary>
-        /// Opens or focuses the Haru.Balance Workbench and routes <paramref name="asset"/> to the first module
+        /// Opens or focuses the Balance Workbench and routes <paramref name="asset"/> to the first module
         /// whose <see cref="IGameBalancerModule.TryAcceptAsset"/> returns <c>true</c>.
         /// </summary>
         /// <param name="asset">ScriptableObject asset to load into its matching balancing module.</param>
@@ -144,7 +144,7 @@ namespace Haru.Balance.Editor
                 }
                 catch (Exception ex)
                 {
-                    Debug.LogWarning($"[Haru.Balance] Failed to instantiate module '{t.FullName}': {ex.Message}");
+                    Debug.LogWarning($"[Balance] Failed to instantiate module '{t.FullName}': {ex.Message}");
                 }
             }
 

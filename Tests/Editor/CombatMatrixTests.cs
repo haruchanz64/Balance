@@ -1,10 +1,10 @@
 using System.Collections.Generic;
-using Haru.Balance.Combat;
-using Haru.Balance.Editor;
+using Balance.Combat;
+using Balance.Editor;
 using NUnit.Framework;
 using UnityEngine;
 
-namespace Haru.Balance.Tests
+namespace Balance.Tests
 {
     public sealed class CombatMatrixTests
     {

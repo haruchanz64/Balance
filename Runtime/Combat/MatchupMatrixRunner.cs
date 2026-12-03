@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace Haru.Balance.Combat
+namespace Balance.Combat
 {
     /// <summary>
     /// Balance classification assigned to a non-mirror cell in a <see cref="MatchupMatrixReport"/>.

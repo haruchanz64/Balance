@@ -1,19 +1,19 @@
 using System.Collections.Generic;
 using System.IO;
-using Haru.Balance.Curves;
-using Haru.Balance.Editor.Core;
-using Haru.Balance.Editor.UI;
-using Haru.Balance.Export;
-using Haru.Balance.Math;
+using Balance.Curves;
+using Balance.Editor.Core;
+using Balance.Editor.UI;
+using Balance.Export;
+using Balance.Math;
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Haru.Balance.Editor.Modules
+namespace Balance.Editor.Modules
 {
     /// <summary>
-    /// Built-in Haru.Balance Workbench module for plotting <see cref="ProgressionCurveAsset"/> curves,
+    /// Built-in Balance Workbench module for plotting <see cref="ProgressionCurveAsset"/> curves,
     /// validating scratchpad math formulas, inspecting A/B ratios, and exporting CSV or JSON.
     /// </summary>
     public sealed class CurvesModule : IGameBalancerModule

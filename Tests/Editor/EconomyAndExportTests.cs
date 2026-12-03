@@ -1,11 +1,11 @@
 using System.Collections.Generic;
-using Haru.Balance.Curves;
-using Haru.Balance.Economy;
-using Haru.Balance.Export;
+using Balance.Curves;
+using Balance.Economy;
+using Balance.Export;
 using NUnit.Framework;
 using UnityEngine;
 
-namespace Haru.Balance.Tests
+namespace Balance.Tests
 {
     public sealed class EconomyAndExportTests
     {

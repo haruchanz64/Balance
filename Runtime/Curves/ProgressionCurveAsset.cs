@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
-using Haru.Balance.Math;
+using Balance.Math;
 using UnityEngine;
 
-namespace Haru.Balance.Curves
+namespace Balance.Curves
 {
     /// <summary>
     /// Mathematical model used by <see cref="ProgressionCurveSettings"/> to evaluate values across levels.
@@ -44,7 +44,7 @@ namespace Haru.Balance.Curves
     }
 
     /// <summary>
-    /// Implement to plug a custom curve formula or external lookup table into Haru.Balance.
+    /// Implement to plug a custom curve formula or external lookup table into Balance.
     /// </summary>
     public interface IProgressionCurve
     {

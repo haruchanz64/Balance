@@ -1,8 +1,8 @@
 using System;
 using System.Collections.Generic;
-using Haru.Balance.Math;
+using Balance.Math;
 
-namespace Haru.Balance.Economy
+namespace Balance.Economy
 {
     /// <summary>
     /// Daily currency snapshot recording inflows, outflows, net delta, ending balance, and mandatory-sink starvation.

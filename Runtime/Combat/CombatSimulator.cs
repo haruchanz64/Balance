@@ -1,8 +1,8 @@
 using System;
 using System.Collections.Generic;
-using Haru.Balance.Math;
+using Balance.Math;
 
-namespace Haru.Balance.Combat
+namespace Balance.Combat
 {
     /// <summary>
     /// Built-in damage mitigation formulas used when no <see cref="IDamageFormula"/> override is supplied.

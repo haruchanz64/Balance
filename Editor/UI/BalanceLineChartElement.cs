@@ -4,7 +4,7 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Haru.Balance.Editor.UI
+namespace Balance.Editor.UI
 {
     /// <summary>
     /// Single plotted line series rendered by <see cref="BalanceLineChartElement"/>.

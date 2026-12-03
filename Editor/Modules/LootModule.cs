@@ -1,17 +1,17 @@
 using System.Collections.Generic;
 using System.IO;
-using Haru.Balance.Editor.Core;
-using Haru.Balance.Export;
-using Haru.Balance.Loot;
+using Balance.Editor.Core;
+using Balance.Export;
+using Balance.Loot;
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Haru.Balance.Editor.Modules
+namespace Balance.Editor.Modules
 {
     /// <summary>
-    /// Built-in Haru.Balance Workbench module for running Monte Carlo loot roll simulations,
+    /// Built-in Balance Workbench module for running Monte Carlo loot roll simulations,
     /// tuning soft/hard pity rules, and inspecting pulls-to-target percentiles.
     /// </summary>
     public sealed class LootModule : IGameBalancerModule

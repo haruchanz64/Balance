@@ -1,16 +1,16 @@
 using System;
 using System.Globalization;
 using System.Text;
-using Haru.Balance.Combat;
-using Haru.Balance.Curves;
-using Haru.Balance.Economy;
-using Haru.Balance.Loot;
+using Balance.Combat;
+using Balance.Curves;
+using Balance.Economy;
+using Balance.Loot;
 using UnityEngine;
 
-namespace Haru.Balance.Export
+namespace Balance.Export
 {
     /// <summary>
-    /// Exports Haru.Balance reports to CSV, JSON, and Markdown tables.
+    /// Exports Balance reports to CSV, JSON, and Markdown tables.
     /// CSV output is directly compatible with SpreadsheetToScriptableObjects.
     /// </summary>
     public static class BalanceReportExporter
@@ -174,7 +174,7 @@ namespace Haru.Balance.Export
         }
 
         /// <summary>
-        /// Serializes any Unity-serializable Haru.Balance report object to JSON via <see cref="JsonUtility"/>.
+        /// Serializes any Unity-serializable Balance report object to JSON via <see cref="JsonUtility"/>.
         /// </summary>
         /// <typeparam name="T">Serializable report type.</typeparam>
         /// <param name="report">Report instance to serialize.</param>

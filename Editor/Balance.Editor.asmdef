@@ -1,8 +1,12 @@
 {
-  "name": "Haru.Balance.Runtime",
-  "rootNamespace": "Haru.Balance",
-  "references": [],
-  "includePlatforms": [],
+  "name": "Balance.Editor",
+  "rootNamespace": "Balance.Editor",
+  "references": [
+    "Balance.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
   "excludePlatforms": [],
   "allowUnsafeCode": false,
   "overrideReferences": false,

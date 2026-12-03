@@ -1,11 +1,11 @@
 #if UNITY_EDITOR
-using Haru.Balance.Editor.Core;
+using Balance.Editor.Core;
 using UnityEngine.UIElements;
 
-namespace Haru.Balance.Samples
+namespace Balance.Samples
 {
     /// <summary>
-    /// Example custom Haru.Balance module demonstrating how to add a project-specific
+    /// Example custom Balance module demonstrating how to add a project-specific
     /// UI Toolkit tab to the Balance Workbench. Auto-discovered via UnityEditor.TypeCache.
     /// </summary>
     public sealed class CustomEffectiveDpsModule : IGameBalancerModule

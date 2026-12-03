@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Globalization;
 
-namespace Haru.Balance.Math
+namespace Balance.Math
 {
     /// <summary>
     /// Zero-dependency recursive-descent math expression parser and evaluator.
